@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Сарсеков Руслан 9-ИС302</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="container nav-wrapper">
+            <a href="home.html" class="logo">ВетЦентр</a>
+            <nav>
+                <ul>
+                    <li><a href="home.html">Главная</a></li>
+                    <li><a href="prise.html">Услуги и цены</a></li>
+                    <li><a href="doctor.html" class="active-link">Врачи</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <a href="home.html" class="btn btn-accent">Записаться</a>
+            </div>
+        </div>
+    </header>
+
+    <section class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Наши специалисты</h2>
+                <p>Врачи, которые регулярно проходят стажировки и находят подход к каждому питомцу</p>
+            </div>
+
+            <div class="doctors-grid">
+                <div class="doctor-card">
+                    <div class="doctor-avatar">👩‍⚕️</div>
+                    <div class="doctor-info">
+                        <div class="doctor-spec">Главный врач, терапевт</div>
+                        <h3>Смирнова Анна Викторовна</h3>
+                        <div class="doctor-exp">Стаж работы: 11 лет • НГАУ</div>
+                        <p style="font-size: 14px; color: var(--text-muted); margin-bottom: 16px;">Специализируется на лечении внутренних болезней кошек и собак, эндокринологии и ведении возрастных пациентов.</p>
+                        <a href="home.html" class="btn btn-primary" style="width: 100%; text-align: center;">Записаться к врачу</a>
+                    </div>
+                </div>
+
+                <div class="doctor-card">
+                    <div class="doctor-avatar">👨‍⚕️</div>
+                    <div class="doctor-info">
+                        <div class="doctor-spec">Ветеринарный хирург</div>
+                        <h3>Ковалев Дмитрий Сергеевич</h3>
+                        <div class="doctor-exp">Стаж работы: 8 лет • МГАВМиБ</div>
+                        <p style="font-size: 14px; color: var(--text-muted); margin-bottom: 16px;">Проводит плановые и экстренные операции, специализируется на травматологии и малоинвазивной хирургии.</p>
+                        <a href="home.html" class="btn btn-primary" style="width: 100%; text-align: center;">Записаться к врачу</a>
+                    </div>
+                </div>
+
+                <div class="doctor-card">
+                    <div class="doctor-avatar">👩‍⚕️</div>
+                    <div class="doctor-info">
+                        <div class="doctor-spec">Врач УЗ-диагностики</div>
+                        <h3>Морозова Елена Павловна</h3>
+                        <div class="doctor-exp">Стаж работы: 6 лет • СПбГУВМ</div>
+                        <p style="font-size: 14px; color: var(--text-muted); margin-bottom: 16px;">Экспертная ультразвуковая диагностика брюшной полости, эхокардиография сердца перед операциями.</p>
+                        <a href="home.html" class="btn btn-primary" style="width: 100%; text-align: center;">Записаться к врачу</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>ВетЦентр</h4>
+                    <p>Круглосуточная ветеринарная помощь и диагностика для кошек, собак и экзотических животных.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Разделы сайта</h4>
+                    <a href="home.html">Главная</a>
+                    <a href="prise.html">Услуги и цены</a>
+                    <a href="doctor.html">Наши врачи</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Контакты</h4>
+                    <p>г. Новосибирск, ул. хзхзхз</p>
+                    <p>Телефон: 8 888 888 8888</p>
+                    <p>Режим работы: 24/7 без выходных</p>
+                </div>
+            </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
