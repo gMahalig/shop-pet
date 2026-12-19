@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Сарсеков Руслан 9-ИС302</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="container nav-wrapper">
+            <a href="home.html" class="logo">🐾 ВетЦентр</a>
+            <nav>
+                <ul>
+                    <li><a href="home.html" class="active-link">Главная</a></li>
+                    <li><a href="prise.html">Услуги и цены</a></li>
+                    <li><a href="doctor.html">Врачи</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <a href="#booking" class="btn btn-accent">Записаться</a>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container hero-grid">
+            <div>
+                <div class="badge">Работаем без выходных • Собственная лаборатория</div>
+                <h1>Забота о здоровье вашего питомца с первых минут</h1>
+                <p>Современная диагностика, опытные ветеринары и бережное отношение без стресса для животных. Запись онлайн за 30 секунд.</p>
+                <div class="hero-buttons">
+                    <a href="prise.html" class="btn btn-primary">Смотреть все услуги и цены</a>
+                    <a href="doctor.html" class="btn btn-outline">Выбрать врача</a>
+                </div>
+            </div>
+
+            <div class="hero-card" id="booking">
+                <h3>Быстрая онлайн-запись</h3>
+                <form class="booking-form">
+                    <div class="form-group">
+                        <input type="text" placeholder="Ваше имя" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" placeholder="Телефон: +7 (___) ___-__-__" required>
+                    </div>
+                    <div class="form-group">
+                        <select id="serviceSelect" required>
+                            <option value="" disabled selected>Выберите услугу</option>
+                            <option value="Первичный прием терапевта">Первичный прием терапевта</option>
+                            <option value="Комплексная вакцинация">Комплексная вакцинация</option>
+                            <option value="УЗИ брюшной полости">УЗИ брюшной полости</option>
+                            <option value="Общий анализ крови">Общий анализ крови</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn btn-accent" style="width: 100%;">Записаться на прием</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Почему владельцы выбирают нас</h2>
+                <p>Переработанный подход к лечению и сервису в нашей клинике</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <h3>🕒 Круглосуточный прием</h3>
+                    <p>Дежурный терапевт, хирург и стационар работают 24/7 без праздников и выходных.</p>
+                </div>
+                <div class="service-card">
+                    <h3>🔬 Анализы за 20 минут</h3>
+                    <p>Собственная экспресс-лаборатория позволяет поставить точный диагноз на первом приеме.</p>
+                </div>
+                <div class="service-card">
+                    <h3>💳 Прозрачный прайс</h3>
+                    <p>Стоимость лечения согласовывается до начала процедур без скрытых доплат.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>🐾 ВетЦентр</h4>
+                    <p>Круглосуточная ветеринарная помощь и диагностика для кошек, собак и экзотических животных.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Разделы сайта</h4>
+                    <a href="home.html">Главная</a>
+                    <a href="prise.html">Услуги и цены</a>
+                    <a href="doctor.html">Наши врачи</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Контакты</h4>
+                    <p>г. Новосибирск, ул. хзхзхз</p>
+                    <p>Телефон: 8 888 888 8888</p>
+                    <p>Режим работы: 24/7 без выходных</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <div class="toast" id="toast">
+        ✅ Заявка отправлена! Администратор свяжется с вами в течение 2 минут.
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
