@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Сарсеков Руслан 9-ИС302</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container nav-wrapper">
+            <a href="home.html" class="logo">ВетЦентр</a>
+            <nav>
+                <ul>
+                    <li><a href="home.html">Главная</a></li>
+                    <li><a href="prise.html" class="active-link">Услуги и цены</a></li>
+                    <li><a href="doctor.html">Врачи</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <a href="home.html" class="btn btn-accent">Записаться</a>
+            </div>
+        </div>
+    </header>
+
+    <section class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Услуги и прозрачные цены</h2>
+                <p>Выберите категорию или воспользуйтесь быстрым поиском по названию процедуры</p>
+            </div>
+
+            <div class="search-box">
+                <input type="text" id="serviceSearch" placeholder="🔍 Поиск услуги (например: УЗИ, вакцинация, осмотр)...">
+            </div>
+
+            <div class="filters">
+                <button class="filter-btn active" data-filter="all">Все услуги</button>
+                <button class="filter-btn" data-filter="therapy">Терапия</button>
+                <button class="filter-btn" data-filter="diagnostics">Диагностика</button>
+                <button class="filter-btn" data-filter="prevention">Профилактика</button>
+            </div>
+
+            <div class="services-grid">
+                <div class="service-card" data-category="therapy">
+                    <div>
+                        <h3>Первичный прием терапевта</h3>
+                        <p>Полный клинический осмотр, термометрия, постановка предварительного диагноза и план лечения.</p>
+                    </div>
+                    <div class="service-footer">
+                        <span class="sell">1 200 ₽</span>
+                        <a href="home.html" class="btn btn-primary">Выбрать</a>
+                    </div>
+                </div>
+
+                <div class="service-card" data-category="prevention">
+                    <div>
+                        <h3>Комплексная вакцинация</h3>
+                        <p>Осмотр перед прививкой, импортная вакцина и оформление международного ветпаспорта.</p>
+                    </div>
+                    <div class="service-footer">
+                        <span class="sell">2 400 ₽</span>
+                        <a href="home.html" class="btn btn-primary">Выбрать</a>
+                    </div>
+                </div>
+
+                <div class="service-card" data-category="diagnostics">
+                    <div>
+                        <h3>УЗИ брюшной полости</h3>
+                        <p>Безопасное обследование внутренних органов на аппарате экспертного класса с расшифровкой.</p>
+                    </div>
+                    <div class="service-footer">
+                        <span class="sell">1 800 ₽</span>
+                        <a href="home.html" class="btn btn-primary">Выбрать</a>
+                    </div>
+                </div>
+
+                <div class="service-card" data-category="diagnostics">
+                    <div>
+                        <h3>Общий анализ крови</h3>
+                        <p>Забор биоматериала и готовый результат в собственной лаборатории за 20 минут.</p>
+                    </div>
+                    <div class="service-footer">
+                        <span class="sell">950 ₽</span>
+                        <a href="home.html" class="btn btn-primary">Выбрать</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>🐾 ВетЦентр</h4>
+                    <p>Круглосуточная ветеринарная помощь и диагностика для кошек, собак и экзотических животных.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Разделы сайта</h4>
+                    <a href="home.html">Главная</a>
+                    <a href="prise.html">Услуги и цены</a>
+                    <a href="doctor.html">Наши врачи</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Контакты</h4>
+                    <p>г. Новосибирск, ул. хзхзхз</p>
+                    <p>Телефон: 8 888 888 8888</p>
+                    <p>Режим работы: 24/7 без выходных</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
